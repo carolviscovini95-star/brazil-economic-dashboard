@@ -1,8 +1,8 @@
 {
-  "snapshot": "data/snapshots/d97df31f5a62e3b3d7a2.csv",
+  "snapshot": "data/snapshots/7f2715b190732f21b85b.csv",
   "last_attempt": {
-    "started_at": "2026-12-05T16:10:13.601384-03:00",
-    "completed_at": "2026-12-05T16:10:23.757434-03:00",
+    "started_at": "2026-12-06T16:08:04.683542-03:00",
+    "completed_at": "2026-12-06T16:08:12.240451-03:00",
     "timezone": "America/Sao_Paulo",
     "status": "success",
     "indicators": {
@@ -29,10 +29,10 @@
         "urls": [
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2022&dataFinal=05/12/2026"
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2022&dataFinal=06/12/2026"
         ],
-        "observations": 5453,
-        "latest": "2026-12-05",
+        "observations": 5454,
+        "latest": "2026-12-06",
         "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
       },
       "unemployment": {
@@ -49,7 +49,7 @@
         "urls": [
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2022&dataFinal=05/12/2026"
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2022&dataFinal=06/12/2026"
         ],
         "observations": 3748,
         "latest": "2026-12-04",
@@ -65,8 +65,8 @@
         "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
       }
     },
-    "active_snapshot": "data/snapshots/d97df31f5a62e3b3d7a2.csv"
+    "active_snapshot": "data/snapshots/7f2715b190732f21b85b.csv"
   },
-  "last_attempt_log": "verification/refresh_20261205T161013_5474fb87.json",
-  "last_successful_refresh": "2026-12-05T16:10:23.757434-03:00"
+  "last_attempt_log": "verification/refresh_20261206T160804_63ea4d2d.json",
+  "last_successful_refresh": "2026-12-06T16:08:12.240451-03:00"
 }
