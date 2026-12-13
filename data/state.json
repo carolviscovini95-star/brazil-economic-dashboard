@@ -1,10 +1,10 @@
 {
   "snapshot": "data/snapshots/16d21b0848c777ad442c.csv",
   "last_attempt": {
-    "started_at": "2026-12-12T01:00:42.964430-03:00",
-    "completed_at": "2026-12-12T01:00:52.848797-03:00",
+    "started_at": "2026-12-12T23:39:21.919980-03:00",
+    "completed_at": "2026-12-12T23:40:04.627226-03:00",
     "timezone": "America/Sao_Paulo",
-    "status": "success",
+    "status": "failed",
     "indicators": {
       "inflation": {
         "source": "IBGE",
@@ -27,13 +27,12 @@
       "selic": {
         "source": "Banco Central do Brasil",
         "urls": [
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2022&dataFinal=12/12/2026"
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016"
         ],
-        "observations": 5460,
-        "latest": "2026-12-12",
-        "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
+        "observations": null,
+        "latest": null,
+        "validation": "Failed",
+        "error": "HTTPSConnectionPool(host='api.bcb.gov.br', port=443): Max retries exceeded with url: /dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016 (Caused by ResponseError('too many 503 error responses'))"
       },
       "unemployment": {
         "source": "IBGE",
@@ -47,13 +46,12 @@
       "exchange": {
         "source": "Banco Central do Brasil",
         "urls": [
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2022&dataFinal=12/12/2026"
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016"
         ],
-        "observations": 3753,
-        "latest": "2026-12-11",
-        "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
+        "observations": null,
+        "latest": null,
+        "validation": "Failed",
+        "error": "HTTPSConnectionPool(host='api.bcb.gov.br', port=443): Max retries exceeded with url: /dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016 (Caused by ResponseError('too many 503 error responses'))"
       },
       "education": {
         "source": "IBGE",
@@ -67,6 +65,6 @@
     },
     "active_snapshot": "data/snapshots/16d21b0848c777ad442c.csv"
   },
-  "last_attempt_log": "verification/refresh_20261212T010042_9319db1e.json",
+  "last_attempt_log": "verification/refresh_20261212T233921_da3b593c.json",
   "last_successful_refresh": "2026-12-12T01:00:52.848797-03:00"
 }
