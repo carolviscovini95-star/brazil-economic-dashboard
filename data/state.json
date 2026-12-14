@@ -1,8 +1,8 @@
 {
   "snapshot": "data/snapshots/16d21b0848c777ad442c.csv",
   "last_attempt": {
-    "started_at": "2026-12-12T23:39:21.919980-03:00",
-    "completed_at": "2026-12-12T23:40:04.627226-03:00",
+    "started_at": "2026-12-13T23:23:55.152558-03:00",
+    "completed_at": "2026-12-13T23:23:58.256464-03:00",
     "timezone": "America/Sao_Paulo",
     "status": "failed",
     "indicators": {
@@ -65,6 +65,6 @@
     },
     "active_snapshot": "data/snapshots/16d21b0848c777ad442c.csv"
   },
-  "last_attempt_log": "verification/refresh_20261212T233921_da3b593c.json",
+  "last_attempt_log": "verification/refresh_20261213T232355_7bef22e8.json",
   "last_successful_refresh": "2026-12-12T01:00:52.848797-03:00"
 }
