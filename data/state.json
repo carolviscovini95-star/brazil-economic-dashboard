@@ -1,8 +1,8 @@
 {
-  "snapshot": "data/snapshots/9bd992a7c84d23b7bcf3.csv",
+  "snapshot": "data/snapshots/b481ae9b2e87bfbb3dfa.csv",
   "last_attempt": {
-    "started_at": "2026-12-17T14:09:16.013706-03:00",
-    "completed_at": "2026-12-17T14:09:26.417311-03:00",
+    "started_at": "2026-12-18T13:40:07.657163-03:00",
+    "completed_at": "2026-12-18T13:40:11.828850-03:00",
     "timezone": "America/Sao_Paulo",
     "status": "success",
     "indicators": {
@@ -29,10 +29,10 @@
         "urls": [
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2022&dataFinal=17/12/2026"
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2022&dataFinal=18/12/2026"
         ],
-        "observations": 5465,
-        "latest": "2026-12-17",
+        "observations": 5466,
+        "latest": "2026-12-18",
         "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
       },
       "unemployment": {
@@ -49,10 +49,10 @@
         "urls": [
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2022&dataFinal=17/12/2026"
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2022&dataFinal=18/12/2026"
         ],
-        "observations": 3757,
-        "latest": "2026-12-17",
+        "observations": 3758,
+        "latest": "2026-12-18",
         "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
       },
       "education": {
@@ -65,8 +65,8 @@
         "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
       }
     },
-    "active_snapshot": "data/snapshots/9bd992a7c84d23b7bcf3.csv"
+    "active_snapshot": "data/snapshots/b481ae9b2e87bfbb3dfa.csv"
   },
-  "last_attempt_log": "verification/refresh_20261217T140916_46d07e56.json",
-  "last_successful_refresh": "2026-12-17T14:09:26.417311-03:00"
+  "last_attempt_log": "verification/refresh_20261218T134007_b28d263a.json",
+  "last_successful_refresh": "2026-12-18T13:40:11.828850-03:00"
 }
