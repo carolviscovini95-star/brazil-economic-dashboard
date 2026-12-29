@@ -1,8 +1,8 @@
 {
-  "snapshot": "data/snapshots/44e7f8c21ba700fd1d5f.csv",
+  "snapshot": "data/snapshots/4ae03edd0ea61fd842f5.csv",
   "last_attempt": {
-    "started_at": "2026-12-28T18:25:43.255203-03:00",
-    "completed_at": "2026-12-28T18:25:49.222649-03:00",
+    "started_at": "2026-12-29T15:39:54.394524-03:00",
+    "completed_at": "2026-12-29T15:39:59.712561-03:00",
     "timezone": "America/Sao_Paulo",
     "status": "success",
     "indicators": {
@@ -29,10 +29,10 @@
         "urls": [
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2022&dataFinal=28/12/2026"
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2022&dataFinal=29/12/2026"
         ],
-        "observations": 5476,
-        "latest": "2026-12-28",
+        "observations": 5477,
+        "latest": "2026-12-29",
         "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
       },
       "unemployment": {
@@ -40,8 +40,8 @@
         "urls": [
           "https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/all"
         ],
-        "observations": 176,
-        "latest": "2026-10-31",
+        "observations": 177,
+        "latest": "2026-11-30",
         "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
       },
       "exchange": {
@@ -49,10 +49,10 @@
         "urls": [
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2022&dataFinal=28/12/2026"
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2022&dataFinal=29/12/2026"
         ],
-        "observations": 3763,
-        "latest": "2026-12-28",
+        "observations": 3764,
+        "latest": "2026-12-29",
         "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
       },
       "education": {
@@ -65,8 +65,8 @@
         "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
       }
     },
-    "active_snapshot": "data/snapshots/44e7f8c21ba700fd1d5f.csv"
+    "active_snapshot": "data/snapshots/4ae03edd0ea61fd842f5.csv"
   },
-  "last_attempt_log": "verification/refresh_20261228T182543_a6566a99.json",
-  "last_successful_refresh": "2026-12-28T18:25:49.222649-03:00"
+  "last_attempt_log": "verification/refresh_20261229T153954_4b45505b.json",
+  "last_successful_refresh": "2026-12-29T15:39:59.712561-03:00"
 }
