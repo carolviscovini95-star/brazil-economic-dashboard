@@ -1,10 +1,10 @@
 {
   "snapshot": "data/snapshots/0dff730739003aedc787.csv",
   "last_attempt": {
-    "started_at": "2026-12-31T15:31:32.687402-03:00",
-    "completed_at": "2026-12-31T15:31:40.871579-03:00",
+    "started_at": "2027-01-01T15:47:22.986428-03:00",
+    "completed_at": "2027-01-01T15:47:33.628668-03:00",
     "timezone": "America/Sao_Paulo",
-    "status": "success",
+    "status": "failed",
     "indicators": {
       "inflation": {
         "source": "IBGE",
@@ -29,10 +29,11 @@
         "urls": [
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2022&dataFinal=31/12/2026"
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2022&dataFinal=31/12/2026",
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2027&dataFinal=01/01/2027"
         ],
-        "observations": 5479,
-        "latest": "2026-12-31",
+        "observations": 5480,
+        "latest": "2027-01-01",
         "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
       },
       "unemployment": {
@@ -49,11 +50,13 @@
         "urls": [
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
           "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
-          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2022&dataFinal=31/12/2026"
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2022&dataFinal=31/12/2026",
+          "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2027&dataFinal=01/01/2027"
         ],
-        "observations": 3766,
-        "latest": "2026-12-31",
-        "validation": "Passed: coverage, dates, unique keys, finite values, and bounds"
+        "observations": null,
+        "latest": null,
+        "validation": "Failed",
+        "error": "404 Client Error: Not Found for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2027&dataFinal=01/01/2027"
       },
       "education": {
         "source": "IBGE",
@@ -67,6 +70,6 @@
     },
     "active_snapshot": "data/snapshots/0dff730739003aedc787.csv"
   },
-  "last_attempt_log": "verification/refresh_20261231T153132_4afb85ee.json",
+  "last_attempt_log": "verification/refresh_20270101T154722_194ac991.json",
   "last_successful_refresh": "2026-12-31T15:31:40.871579-03:00"
 }
